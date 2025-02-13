@@ -13,9 +13,14 @@
   ` cd {path}\ShelfControl\contrib\container`
   * Run initial install of packages (see venv if comfortable)
   `docker compose run --rm inventree-server invoke update`
+
+  * Initialize demo dataset
+  `docker compose run --rm inventree-server invoke dev.setup-test -i`
+
   * Create Superuser for testing (not a permanent addition, after first commit this wont be necessary)
   `docker compose run inventree-server invoke superuser`
   * Follow instructions
+
   * Launch application
   `docker compose up -d`
   * open <a>http://inventree.localhost/</a>
