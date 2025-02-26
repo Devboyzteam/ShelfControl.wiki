@@ -14,6 +14,8 @@ follow instructions:
 follow until [Running Inventree](https://docs.inventree.org/en/stable/develop/devcontainer/#running-inventree)
 Use that direction to start.
 
+
+
 Run frontend server
 run the command `invoke int.frontend-compile`. Wait for this to finish
 `invoke dev.frontend-server` This will take up a terminal so you will have to create a new terminal to perform operations. 
@@ -23,3 +25,4 @@ The process of the dummy data will include an admin account
 u: `admin`
 p: `inventree`
 
+vist [locahhost:5173](http://localhost:5173/platform)
